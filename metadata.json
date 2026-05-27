@@ -1,0 +1,6 @@
+{
+  "name": "智能文档搜题解析器",
+  "description": "基于本地导入文档库（PDF, PPT, Word）与AI智能自动推理的拍照搜题、整页搜题解析工具",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
